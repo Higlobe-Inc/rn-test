@@ -31,6 +31,7 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
 
 # typescript
@@ -39,3 +40,20 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# testing
+coverage/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AI / agent tooling (local config, not project source)
+.claude/
+AGENTS.md
+CLAUDE.md
+
+# OS
+Thumbs.db
